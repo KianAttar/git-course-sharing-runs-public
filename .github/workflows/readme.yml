@@ -1,0 +1,8 @@
+name: readme
+on: pull_request
+jobs:
+  readme-says-how-to-install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: grep -q "Install" README.md
